@@ -3,7 +3,7 @@
 
 package:
   name: r-santoku
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 10079cee9de5536d8ea8c2950725911799122ca4c1c72366e1b4f9734a3ac086
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
